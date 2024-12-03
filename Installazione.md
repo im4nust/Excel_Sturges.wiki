@@ -58,3 +58,4 @@ Se l'intervallo di dati è `A1:A100`, la formula per utilizzare la macro sarebbe
 
 Questa guida fornisce una panoramica generale dell'installazione e dell'utilizzo della macro "Classi". Per informazioni più dettagliate, consulta il codice sorgente e la documentazione del repository GitHub.
 
+![esempio](images/example.png)
