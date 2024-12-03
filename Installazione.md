@@ -21,3 +21,40 @@ Questa pagina wiki fornisce una guida dettagliata su come installare e utilizzar
 ###  in alternativa:
     * importa il modulo direttamente dal menu `File` > `Importa` e seleziona `Classi.bas` nella cartella di progetto clonata.
 
+
+4. **Utilizzo della Macro:**
+    * Torna al foglio di calcolo Excel.
+    * Seleziona l'intervallo di celle contenente i dati numerici che desideri analizzare.
+    * In una cella vuota, digita la seguente formula: `=Classi(intervallo_dati)`, sostituendo "intervallo_dati" con il riferimento all'intervallo di celle selezionato.
+    * Premi `Invio`.
+
+**Risultati:**
+
+La macro genererà una tabella con le seguenti informazioni:
+
+* Classi `k`: Il numero di classi calcolato in base al numero di dati.
+* Intervalli: Gli estremi inferiore (`Da`) e superiore (`A`) di ciascun intervallo di classe.
+* Numerosità: Il numero di dati che rientrano in ciascun intervallo.
+* Percentuale: La percentuale di dati in ciascun intervallo rispetto al totale.
+
+Oltre alla tabella di frequenza, la macro calcolerà e visualizzerà anche le seguenti statistiche descrittive:
+
+* Numerosità del campione
+* Minimo
+* Massimo
+* Media
+* Scostamento (deviazione standard)
+* Varianza
+
+**Note Importanti:**
+
+* Assicurati che i dati di input siano numerici. La macro potrebbe restituire errori se l'intervallo di celle contiene testo o altri tipi di dati non numerici.
+* Il numero di classi `k` viene calcolato automaticamente dalla macro utilizzando la regola di Sturges. 
+* Puoi personalizzare il codice della macro per modificare il metodo di calcolo di `k` o per aggiungere altre funzionalità.
+
+**Esempio:**
+
+Se l'intervallo di dati è `A1:A100`, la formula per utilizzare la macro sarebbe: `=Classi(A1:A100)`.
+
+Questa guida fornisce una panoramica generale dell'installazione e dell'utilizzo della macro "Classi". Per informazioni più dettagliate, consulta il codice sorgente e la documentazione del repository GitHub.
+
