@@ -1,4 +1,4 @@
-## Installazione della Macro: Classi
+## Installazione e Uso della funzione 'Classi'
 
 Questa pagina wiki fornisce una guida dettagliata su come installare e utilizzare la macro "Classi". La macro è progettata per analizzare un set di dati numerici e generare una tabella di frequenza con statistiche descrittive. 
 
@@ -13,13 +13,13 @@ Questa pagina wiki fornisce una guida dettagliata su come installare e utilizzar
 
 2. **Aprire il File della Macro:** Dopo aver clonato il repository, apri un nuovo file Excel e importa il modulo Classi.bas contenente il codice VBA. Questo file contiene la funzione `Classi` che esegue l'analisi e la classificazione dei dati.
 
-3. **Importare la Macro in Excel:**
+3. **Importare la Funzione in Excel:**
     * Apri un nuovo foglio di calcolo Excel.
     * Premi `ALT + F11` per aprire l'editor VBA.
     * Nel menu, seleziona  `Inserisci` > `Modulo`.
     * Copia e incolla il codice della macro dal file clonato nel modulo VBA appena creato.
-###  in alternativa:
-    * importa il modulo direttamente dal menu `File` > `Importa` e seleziona `Classi.bas` nella cartella di progetto clonata.
+ In alternativa:
+    * Importa il modulo direttamente dal menu `File` > `Importa` e seleziona `Classi.bas` nella cartella di progetto clonata.
 
 
 4. **Utilizzo della Macro:**
